@@ -1,0 +1,24 @@
+// Remote video embeds (YouTube, Vimeo, Kaltura via oEmbed) keep their shape.
+//
+// The oEmbed iframe is emitted with fixed width/height attributes (640x360)
+// and only max-width: 100%. In a column narrower than 640px (a two- or
+// three-column Layout Builder section, or a phone) the width shrinks while
+// the height stays at 360px, so the player turns into a tall box and the
+// video looks squeezed. Let the height follow the width instead.
+.media--type-remote-video iframe.media-oembed-content,
+iframe.media-oembed-content {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+// A centred embed in rich text is an <article> sized to its content; with
+// the iframe at width: 100% it needs a width of its own, capped at the
+// embed's native 640px.
+article.media--type-remote-video.align-center {
+  width: 100%;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
