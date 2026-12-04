@@ -502,7 +502,7 @@ nav.block-group-content-menu.navbar {
   margin-inline: 0;
 }
 
-html {
+html:not(:has(> body.cke_editable)) {
   overflow-x: clip;
 }
 

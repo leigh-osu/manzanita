@@ -128,6 +128,11 @@
 // 100vw includes the scrollbar on platforms with classic (non-overlay)
 // scrollbars, so the bleed can create a ~15px horizontal overflow; clip it.
 // (clip, unlike hidden, does not turn html into a scroll container.)
-html {
+//
+// This stylesheet is also loaded inside the CKEditor editing iframe
+// (ckeditor_stylesheets), where html is the only thing that can scroll: the
+// clip there cut off anything wider than the editor, such as a wide table,
+// with no scrollbar to reach it. Leave the editing document alone.
+html:not(:has(> body.cke_editable)) {
   overflow-x: clip;
 }
