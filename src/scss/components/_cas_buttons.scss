@@ -8,21 +8,22 @@
   // both axes now that the corners are square-ish.
   --bs-btn-padding-x: 0.75rem;
   --bs-btn-padding-y: 0.28rem;
-  // CAS resting look for every variant: near-white face, 2px Beaver-gold
-  // border, beaver-orange uppercase Open Sans Medium label. Loads after
-  // madrone, so these custom properties beat the .btn-primary/-secondary/…
-  // resting values; each variant's hover/active/disabled states are left
-  // alone.
-  --bs-btn-bg: #{$neutral-100};
+  // CAS resting look for every variant, and so for any button that names no
+  // scheme: the dark scheme — beaver-orange face, 2px Beaver-gold border,
+  // near-white uppercase Open Sans Medium label. Loads after madrone, so
+  // these custom properties beat the .btn-primary/-secondary/… resting
+  // values; each variant's active/disabled states are left alone.
+  // (Until 1.4.0 the unspecified default was the light scheme.)
+  --bs-btn-bg: #{$osuorange};
   --bs-btn-font-size: 1rem;
   --bs-btn-border-width: 2px;
   --bs-btn-border-color: #{$luminance-400};
-  --bs-btn-color: #{$osuorange};
-  // Hover: beaver-orange fill; label flips to white for contrast, the gold
-  // border stays. Overrides every variant's own hover scheme.
-  --bs-btn-hover-bg: #{$osuorange};
+  --bs-btn-color: #{$neutral-100};
+  // Hover: the scheme reverses — near-white face, beaver-orange label; the
+  // gold border stays. Overrides every variant's own hover scheme.
+  --bs-btn-hover-bg: #{$neutral-100};
   --bs-btn-hover-border-color: #{$luminance-400};
-  --bs-btn-hover-color: #{$bucktoothwhite};
+  --bs-btn-hover-color: #{$osuorange};
   font-family: 'Open Sans', sans-serif;
   font-weight: 500;
   // Wide tracking for the uppercase labels (overrides the body's -0.01em).
@@ -40,12 +41,12 @@
   }
 }
 
-// Named CAS schemes, applied alongside .btn (class="btn cas-button-dark").
-// The .btn default above IS the light scheme; cas-button-light just makes
-// the choice explicit. cas-button-dark inverts it: orange face with a light
-// label, reversing on rollover. Both keep the 2px Beaver-gold border, and
-// the .btn.class specificity outranks madrone's .btn-primary/-secondary
-// variants.
+// Named CAS schemes, applied alongside .btn (class="btn cas-button-light").
+// The .btn default above IS the dark scheme; cas-button-dark just makes the
+// choice explicit. cas-button-light inverts it: near-white face with an
+// orange label, filling orange on rollover. Both keep the 2px Beaver-gold
+// border, and the .btn.class specificity outranks madrone's
+// .btn-primary/-secondary variants.
 // madrone's input--submit template marks the primary action .osu-btn-primary
 // and every other submit .osu-btn-light, but its compiled CSS defines neither:
 // they arrive as inert hooks. So both fell through to the .btn default above
