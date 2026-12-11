@@ -1,0 +1,165 @@
+.ck-content {
+  --bs-body-line-height: 1.6;
+  --bs-body-color: #212529;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-link-color: #d73f09;
+  --bs-link-color-rgb: 215, 63, 9;
+  --bs-link-hover-color: #d73f09;
+  --bs-link-hover-color-rgb: 215, 63, 9;
+  color: #212529;
+  letter-spacing: -0.01em;
+  line-height: 1.6;
+}
+.ck-content :root {
+  --bs-body-line-height: 1.6;
+  --bs-body-color: #212529;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-secondary-color: rgba(33, 37, 41, 0.75);
+  --bs-secondary-color-rgb: 33, 37, 41;
+  --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+  --bs-tertiary-color-rgb: 33, 37, 41;
+  --bs-link-color: #d73f09;
+  --bs-link-color-rgb: 215, 63, 9;
+  --bs-link-hover-color: #d73f09;
+  --bs-link-hover-color-rgb: 215, 63, 9;
+  --bs-highlight-color: #212529;
+}
+.ck-content body {
+  letter-spacing: -0.01em;
+}
+.ck-content a {
+  text-decoration: none;
+}
+.ck-content a:hover,
+.ck-content a:focus {
+  text-decoration: underline;
+  text-decoration-color: #d73f09;
+}
+.ck-content h1, .ck-content h2, .ck-content h3, .ck-content h4, .ck-content h5, .ck-content h6 {
+  color: #212529;
+}
+.ck-content h1 {
+  font-size: clamp(1.425rem, 1.425rem + 2.1vw, 3rem);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+.ck-content h2 {
+  font-size: clamp(1.365rem, 1.365rem + 1.38vw, 2.4rem);
+  font-weight: 400;
+  margin-block: 0.5rem;
+}
+.ck-content h3 {
+  font-family: "Stratum2Web", serif;
+  font-size: clamp(1.295rem, 1.295rem + 0.54vw, 1.7rem);
+  font-weight: 500;
+  margin-block: 0.5rem;
+}
+.ck-content h4,
+.ck-content h5 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-block: 0.2rem;
+}
+.ck-content h6 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-block: 0.2rem;
+}
+.ck-content .osu-text-bucktoothwhite h2, .ck-content .osu-text-bucktoothwhite h4, .ck-content .osu-text-bucktoothwhite h6 {
+  color: hsl(0, 0%, 100%);
+}
+.ck-content .btn {
+  --bs-btn-border-radius: 0;
+  --bs-btn-padding-x: 0.75rem;
+  --bs-btn-padding-y: 0.28rem;
+  --bs-btn-bg: #f7f5f5;
+  --bs-btn-font-size: 1rem;
+  --bs-btn-border-width: 2px;
+  --bs-btn-border-color: #ffb500;
+  --bs-btn-color: #d73f09;
+  --bs-btn-hover-bg: #d73f09;
+  --bs-btn-hover-border-color: #ffb500;
+  --bs-btn-hover-color: #fff;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin: 0.5em;
+  text-transform: uppercase;
+}
+.ck-content .btn, .ck-content .btn:hover, .ck-content .btn:focus, .ck-content .btn:active {
+  text-decoration: none;
+}
+.ck-content .btn.cas-button-light,
+.ck-content .btn.osu-btn-light {
+  --bs-btn-bg: #f7f5f5;
+  --bs-btn-border-color: #ffb500;
+  --bs-btn-color: #d73f09;
+  --bs-btn-hover-bg: #d73f09;
+  --bs-btn-hover-border-color: #ffb500;
+  --bs-btn-hover-color: #fff;
+}
+.ck-content .btn.cas-button-dark,
+.ck-content .btn.osu-btn-primary,
+.ck-content .form-submit {
+  --bs-btn-bg: #d73f09;
+  --bs-btn-border-color: #ffb500;
+  --bs-btn-color: #f7f5f5;
+  --bs-btn-hover-bg: #f7f5f5;
+  --bs-btn-hover-border-color: #ffb500;
+  --bs-btn-hover-color: #d73f09;
+}
+.ck-content .form-submit:not(.btn) {
+  border: 2px solid #ffb500;
+  border-radius: 0;
+  background-color: #d73f09;
+  color: #f7f5f5;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin: 0.5em;
+  padding: 0.28rem 0.75rem;
+  text-transform: uppercase;
+}
+.ck-content .form-submit:not(.btn):hover, .ck-content .form-submit:not(.btn):focus {
+  background-color: #f7f5f5;
+  color: #d73f09;
+}
+.ck-content :where(.sand) {
+  color: #e0e0e0;
+}
+.ck-content :where(.moondust) {
+  color: #c6dae7;
+}
+.ck-content :where(.reindeer-moss) {
+  color: #c4d6a4;
+}
+.ck-content :where(.pine-stand) {
+  color: #4a773c;
+}
+.ck-content :where(.osu) {
+  color: #d73f09;
+}
+.ck-content .indent-1 {
+  margin-left: 2.5rem;
+}
+.ck-content .indent-2 {
+  margin-left: 5rem;
+}
+.ck-content .indent-3 {
+  margin-left: 7.5rem;
+}
+@media (max-width: 768px) {
+  .ck-content .indent-1,
+  .ck-content .indent-2 {
+    margin-left: 1.5rem;
+  }
+  .ck-content .indent-3 {
+    margin-left: 3rem;
+  }
+}
+.ck-content table {
+  font-size: 0.9rem;
+}
+
+/*# sourceMappingURL=manzanita-ckeditor.css.map */

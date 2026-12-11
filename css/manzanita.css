@@ -1268,15 +1268,15 @@ header[role=banner] {
 
 .layout-container .osu-table,
 .layout-container .osu-table-orange,
-.layout-container table:not(.table) {
+.layout-container table {
   font-size: 0.9rem;
 }
-.layout-container table:not(.table) {
+.layout-container table {
   height: auto !important;
   max-width: none !important;
 }
-.layout-container table:not(.table) th,
-.layout-container table:not(.table) td {
+.layout-container table th,
+.layout-container table td {
   height: auto !important;
   max-width: none !important;
   min-width: 0 !important;
@@ -1284,7 +1284,7 @@ header[role=banner] {
   width: auto !important;
   word-break: normal !important;
 }
-.layout-container table:not(.table) th {
+.layout-container table th {
   background-color: #212529 !important;
   box-shadow: none !important;
   color: #fff !important;
@@ -1881,15 +1881,15 @@ header[role=banner] {
 
 .layout-container .osu-table,
 .layout-container .osu-table-orange,
-.layout-container table:not(.table) {
+.layout-container table {
   font-size: 0.9rem;
 }
-.layout-container table:not(.table) {
+.layout-container table {
   height: auto !important;
   max-width: none !important;
 }
-.layout-container table:not(.table) th,
-.layout-container table:not(.table) td {
+.layout-container table th,
+.layout-container table td {
   height: auto !important;
   max-width: none !important;
   min-width: 0 !important;
@@ -1897,7 +1897,7 @@ header[role=banner] {
   width: auto !important;
   word-break: normal !important;
 }
-.layout-container table:not(.table) th {
+.layout-container table th {
   background-color: #212529 !important;
   box-shadow: none !important;
   color: #fff !important;

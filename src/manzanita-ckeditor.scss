@@ -1,0 +1,39 @@
+// Manzanita inside CKEditor 5.
+//
+// CKEditor 5 edits in the page itself, not in an iframe, so it cannot be
+// handed css/manzanita.css the way CKEditor 4 was: the whole theme would land
+// on the admin page around the editor. Everything here is scoped to
+// .ck-content, the editing area. madrone ships the same kind of file
+// (dist/madrone-ckeditor-styles.css) and Drupal loads it first, so this only
+// carries what CAS changes on top of it, limited to what an editor can
+// actually put in body content.
+//
+// Compile with: sass src/manzanita-ckeditor.scss css/manzanita-ckeditor.css
+
+@import 'scss/abstracts/cas_variables';
+
+.ck-content {
+  // The body-level rules from base/_cas_typography: there they sit on :root
+  // and body, which have no meaning inside the editing area.
+  --bs-body-line-height: 1.6;
+  --bs-body-color: #{$paddletailblack};
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-link-color: #{$osuorange};
+  --bs-link-color-rgb: 215, 63, 9;
+  --bs-link-hover-color: #{$osuorange};
+  --bs-link-hover-color-rgb: 215, 63, 9;
+  color: $paddletailblack;
+  letter-spacing: -0.01em;
+  line-height: 1.6;
+
+  @import 'scss/base/cas_typography';
+  @import 'scss/components/cas_buttons';
+  @import 'scss/components/cas_legacy_icon_colors';
+  @import 'scss/components/cas_text_indent';
+
+  // Content tables at the front end's size. components/_cas_tables scopes
+  // its rules to .layout-container, which the editing area is not inside.
+  table {
+    font-size: 0.9rem;
+  }
+}

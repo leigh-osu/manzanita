@@ -2,10 +2,16 @@
 // (unclassed content tables, views tables, the weather and people listings
 // alike) plus the explicit .osu-table variants. Scoped to the page so
 // admin/Layout Builder chrome keeps its own sizes.
+//
+// Tables carrying Bootstrap's .table are included: CKEditor 5 writes
+// class="table" onto every table it saves, so the class says nothing about
+// what the author wanted, and madrone dresses those tables as .osu-table
+// anyway. Leaving them out made a table change size, and lose the fixes
+// below, the first time its page was saved.
 .layout-container {
   .osu-table,
   .osu-table-orange,
-  table:not(.table) {
+  table {
     font-size: 0.9rem;
   }
 
@@ -16,7 +22,7 @@
   // .table-responsive wrapper instead of being crushed into the column, and
   // header cells take the standard dark header. Cell widths and backgrounds
   // are left alone -- some are deliberate.
-  table:not(.table) {
+  table {
     height: auto !important;
     max-width: none !important;
 
