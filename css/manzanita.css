@@ -1293,6 +1293,9 @@ header[role=banner] {
   font-weight: 600 !important;
   line-height: inherit !important;
 }
+.layout-container table td[style*=background-color] {
+  box-shadow: none !important;
+}
 
 .cas-dfs-cards .views-exposed-form {
   margin-bottom: 1.5rem;
@@ -1905,6 +1908,9 @@ header[role=banner] {
   color: #fff !important;
   font-weight: 600 !important;
   line-height: inherit !important;
+}
+.layout-container table td[style*=background-color] {
+  box-shadow: none !important;
 }
 
 :where(.node--type-plant-variety-release .field) {

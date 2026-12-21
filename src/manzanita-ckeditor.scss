@@ -35,5 +35,11 @@
   // its rules to .layout-container, which the editing area is not inside.
   table {
     font-size: 0.9rem;
+
+    // As on the page (components/_cas_tables): a cell's own background
+    // colour is not painted over by the stripe.
+    td[style*='background-color'] {
+      box-shadow: none !important;
+    }
   }
 }
