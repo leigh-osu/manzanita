@@ -33,6 +33,13 @@
   // label (.paragraph-menu ul li a i { width: 100%; font-size: 36px; }).
   i {
     display: inline-block;
+  }
+
+  // Only an icon with no size chosen gets the D7 size: the block form's Size
+  // select adds a Font Awesome fa-2x … fa-10x class, and a font-size set here
+  // would override it, so the editor's choice changed nothing. 2x is 2em of
+  // the 18px body text, the same 36px.
+  i:not(.fa-2x, .fa-3x, .fa-4x, .fa-5x, .fa-6x, .fa-7x, .fa-8x, .fa-9x, .fa-10x) {
     font-size: 36px;
   }
 }
