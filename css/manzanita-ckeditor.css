@@ -161,5 +161,8 @@
 .ck-content table {
   font-size: 0.9rem;
 }
+.ck-content table td[style*=background-color] {
+  box-shadow: none !important;
+}
 
 /*# sourceMappingURL=manzanita-ckeditor.css.map */

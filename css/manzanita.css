@@ -1067,6 +1067,8 @@ header[role=banner] {
 
 .field--name-field-osu-menu-bar-item-icon i {
   display: inline-block;
+}
+.field--name-field-osu-menu-bar-item-icon i:not(.fa-2x, .fa-3x, .fa-4x, .fa-5x, .fa-6x, .fa-7x, .fa-8x, .fa-9x, .fa-10x) {
   font-size: 36px;
 }
 
@@ -1290,6 +1292,9 @@ header[role=banner] {
   color: #fff !important;
   font-weight: 600 !important;
   line-height: inherit !important;
+}
+.layout-container table td[style*=background-color] {
+  box-shadow: none !important;
 }
 
 .cas-dfs-cards .views-exposed-form {
@@ -1903,6 +1908,9 @@ header[role=banner] {
   color: #fff !important;
   font-weight: 600 !important;
   line-height: inherit !important;
+}
+.layout-container table td[style*=background-color] {
+  box-shadow: none !important;
 }
 
 :where(.node--type-plant-variety-release .field) {

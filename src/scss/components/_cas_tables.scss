@@ -51,5 +51,13 @@
       font-weight: 600 !important;
       line-height: inherit !important;
     }
+
+    // A cell given its own background colour in the editor keeps it.
+    // Bootstrap's stripe is an opaque inset box-shadow painted over the
+    // cell's background, so on striped rows the colour was hidden and only
+    // showed through the translucent hover tint.
+    td[style*='background-color'] {
+      box-shadow: none !important;
+    }
   }
 }
